@@ -1,8 +1,5 @@
 Hey there! I'm Shah Faisal, an experienced Developer with a passion for Web design and Development, problem-solving, and a deep understanding of software development principles. I specialize in managing and executing software projects.<br>Check out my <a href="https://shahblogg.netlify.app/">Blog 📒<a/>. 
- 
-<a href="https://heyshah.netlify.app/">V2 Portfolio<a/>
 
-v3
 https://heyshah.site/
 
 ##  Tech stack💼
